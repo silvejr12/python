@@ -1,0 +1,32 @@
+[
+  {
+    "id": "EVT-101",
+    "host": "srv-app-01",
+    "livello": "CRITICAL",
+    "messaggio": "Tentativo SQL Injection intercettato"
+  },
+  {
+    "id": "EVT-102",
+    "host": "srv-db-01",
+    "livello": "INFO",
+    "messaggio": "Backup completato con successo"
+  },
+  {
+    "id": "EVT-103",
+    "host": "srv-auth-02",
+    "livello": "WARNING",
+    "messaggio": "Certificato SSL in scadenza tra 7 giorni"
+  },
+  {
+    "id": "EVT-104",
+    "host": "srv-proxy-01",
+    "livello": "CRITICAL",
+    "messaggio": "Saturazione connessioni syn-flood DDoS"
+  },
+  {
+    "id": "EVT-105",
+    "host": "srv-mail-01",
+    "livello": "INFO",
+    "messaggio": "Servizio riavviato"
+  }
+]
